@@ -1,0 +1,86 @@
+await ethers.provider.getBalance("0xFABB0ac9d68B0B445fB7357272Ff202C5651694a");
+});
+value: ethers.parseEther("10")
+to: "0xFABB0ac9d68B0B445fB7357272Ff202C5651694a",
+await funder.sendTransaction({
+const [funder] = await ethers.getSigners();
+});
+    value: ethers.parseEther("10") // send 10 ETH
+Ff202C5651694a",
+await funder.sendT    to: "0xFABB0ac9d68B0B445fB7357272
+const [funder] = await ethers.getSigners(); // this is Account #0 with 10000 ETH
+});
+    to: "0xFABB0ac9d68B0B445fB7357272F    value: ethers.parseEther("10") // send 10 ETH
+await funder.sendTransaction({
+const [funder] = await ethers.getSigners(); // this is Account #0 with 10000 ETH
+await tx2.wait();
+);
+    { value: 1000n }
+    "0x0000000000000000000000000000000000000000",
+    Math.floor(Date.now() / 1000) + 3600, 
+    1000n, 
+    "Test job", 
+const tx2 = await chainXUpwork.postJob(
+);
+    { value: 1000n }
+    "0x0000000000000000000000000000000000000000",
+    Math.floor(Date.now() / 1000) + 3600, 
+    1000n, 
+    "Test job", 
+const tx2 = await chainXUpwork.postJob(
+await tx.wait();
+);
+    { value: 1000n }                         // send the payment in wei
+    "0x0000000000000000000000000000000000000000", // native ETH
+    Math.floor(Date.now() / 1000) + 3600,   // deadline 1 hour from now
+    1000n,                                   // payment in wei
+    "Test job",                              // description
+let tx = await chainXUpwork.postJob(
+await tx.wait();
+);
+    { value: 1000n }                         // <-- send the payment in wei
+    "0x0000000000000000000000000000000000000000", // native ETH
+    Math.floor(Date.now() / 1000) + 3600,   // deadline 1 hour from now
+    1000n,                                   // payment in wei
+    "Test job",                              // description
+const tx = await chainXUpwork.postJob(
+await tx.wait();
+);
+    { value: 1000n }                         // <-- send the payment in wei
+    "0x0000000000000000000000000000000000000000", // native ETH
+    Math.floor(Date.now() / 1000) + 3600,   // deadline 1 hour from now
+    1000n,                                   // payment in wei
+    "Test job",                              // description
+await tx.wait()const tx = await chainXUpwork.postJob(
+);
+    "0x0000000000000000000000000000000000000000" // use native ETH
+    Math.floor(Date.now()/1000) + 3600, // deadline 1 hour from now (unix timestamp)
+    1000n,                   // payment in wei
+    "Test job",              // description
+const tx = await chainXUpwork.postJob(
+console.log("Job Count:", count.toString());
+const count = await chainXUpwork.jobCount();
+);
+  "0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512"
+  "ChainXUpwork", 
+const chainXUpwork = await ethers.getContractAt(
+const count = await chainXUpwork.jobCount();
+console
+const count = await chainXUpwork.jobCount();
+console
+const count = await chainXUpwork.jobCount();
+);
+  "0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512"
+  "ChainXUpwork", 
+const chainXUpwork = await ethers.getContractAt(
+);
+  "0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512"
+  "ChainXUpwork", 
+const chainXUpwork = await ethers.getContractAt(
+const count = awaconsole.log("Job Count:", count.toString());
+);
+  "0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512" // your deployed address
+const chai  "ChainXUpwork",
+const { ethers } = require("hardhat");
+console.log(deployer.address)
+const [deployer] = await ethers.getSigners()
